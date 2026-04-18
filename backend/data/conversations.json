@@ -1,0 +1,221 @@
+{
+  "conversations": {
+    "eae26482-5f77-475c-aa29-201dac9f7939": {
+      "history": [
+        {
+          "role": "user",
+          "content": "Form for tracking daily workouts including exercise name, sets, and reps",
+          "timestamp": "2026-04-18T07:03:22.326Z"
+        }
+      ],
+      "schemas": [],
+      "version": 0,
+      "createdAt": "2026-04-18T07:03:22.319Z",
+      "updatedAt": "2026-04-18T07:03:22.326Z"
+    },
+    "5d4ecce0-4abb-4d58-8f9b-0d42ee9cae3b": {
+      "history": [
+        {
+          "role": "user",
+          "content": "Form for tracking daily workouts including exercise name, sets, and reps",
+          "timestamp": "2026-04-18T07:03:23.231Z"
+        }
+      ],
+      "schemas": [],
+      "version": 0,
+      "createdAt": "2026-04-18T07:03:23.221Z",
+      "updatedAt": "2026-04-18T07:03:23.231Z"
+    },
+    "24aa4768-3634-431b-8bf8-2c928adfdf7b": {
+      "history": [
+        {
+          "role": "user",
+          "content": "Form for tracking daily workouts including exercise name, sets, and reps",
+          "timestamp": "2026-04-18T07:04:47.553Z"
+        }
+      ],
+      "schemas": [],
+      "version": 0,
+      "createdAt": "2026-04-18T07:04:47.545Z",
+      "updatedAt": "2026-04-18T07:04:47.553Z"
+    },
+    "51d9960c-884e-4406-9a1a-aa5a835151b7": {
+      "history": [
+        {
+          "role": "user",
+          "content": "Form for tracking daily workouts including exercise name, sets, and reps",
+          "timestamp": "2026-04-18T07:04:48.969Z"
+        }
+      ],
+      "schemas": [],
+      "version": 0,
+      "createdAt": "2026-04-18T07:04:48.961Z",
+      "updatedAt": "2026-04-18T07:04:48.969Z"
+    },
+    "517f6af6-4a09-414d-a6b2-5a3a940b8eca": {
+      "history": [
+        {
+          "role": "user",
+          "content": "Form for capturing a patient intake including medical history and allergies",
+          "timestamp": "2026-04-18T07:07:00.946Z"
+        }
+      ],
+      "schemas": [],
+      "version": 0,
+      "createdAt": "2026-04-18T07:07:00.940Z",
+      "updatedAt": "2026-04-18T07:07:00.946Z"
+    },
+    "b951f60a-8817-4651-874f-916ea2b0cfd4": {
+      "history": [
+        {
+          "role": "user",
+          "content": "Form for capturing a patient intake including medical history and allergies",
+          "timestamp": "2026-04-18T07:07:02.348Z"
+        }
+      ],
+      "schemas": [],
+      "version": 0,
+      "createdAt": "2026-04-18T07:07:02.340Z",
+      "updatedAt": "2026-04-18T07:07:02.348Z"
+    },
+    "f23aa3fe-85b7-49e5-8b0d-4d92b9437370": {
+      "history": [
+        {
+          "role": "user",
+          "content": "Form for capturing a patient intake including medical history and allergies",
+          "timestamp": "2026-04-18T07:08:22.996Z"
+        }
+      ],
+      "schemas": [],
+      "version": 0,
+      "createdAt": "2026-04-18T07:08:22.991Z",
+      "updatedAt": "2026-04-18T07:08:22.996Z"
+    },
+    "74738fcf-2ed8-4715-86f3-7e723255085c": {
+      "history": [
+        {
+          "role": "user",
+          "content": "Form for capturing a patient intake including medical history and allergies",
+          "timestamp": "2026-04-18T07:08:24.157Z"
+        }
+      ],
+      "schemas": [],
+      "version": 0,
+      "createdAt": "2026-04-18T07:08:24.145Z",
+      "updatedAt": "2026-04-18T07:08:24.157Z"
+    },
+    "1ed95cdf-7e76-49d8-a956-b7c024b4373c": {
+      "history": [
+        {
+          "role": "user",
+          "content": "Simple form",
+          "timestamp": "2026-04-18T07:09:41.895Z"
+        }
+      ],
+      "schemas": [],
+      "version": 0,
+      "createdAt": "2026-04-18T07:09:41.889Z",
+      "updatedAt": "2026-04-18T07:09:41.895Z"
+    },
+    "3dbb46f8-f144-4d92-a875-3c5096ef658d": {
+      "history": [
+        {
+          "role": "user",
+          "content": "Simple form",
+          "timestamp": "2026-04-18T07:09:42.667Z"
+        }
+      ],
+      "schemas": [],
+      "version": 0,
+      "createdAt": "2026-04-18T07:09:42.657Z",
+      "updatedAt": "2026-04-18T07:09:42.667Z"
+    },
+    "3e314020-38d4-4bd7-8470-ddc2fa619bfa": {
+      "history": [
+        {
+          "role": "user",
+          "content": "Form for taking an employee pulse survey",
+          "timestamp": "2026-04-18T07:13:20.374Z"
+        },
+        {
+          "role": "assistant",
+          "content": "{\"status\":\"clarification_needed\",\"questions\":[\"Which specific fields should be included in the form?\",\"Which of those fields should be required versus optional?\"]}",
+          "timestamp": "2026-04-18T07:13:21.959Z"
+        },
+        {
+          "role": "user",
+          "content": "Please include Name, Department, Satisfaction (1-5), and Comments. All except comment are required.",
+          "timestamp": "2026-04-18T07:14:08.390Z"
+        },
+        {
+          "role": "assistant",
+          "content": "{\"formId\":\"form_odx9fk\",\"version\":1,\"schema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"type\":\"object\",\"title\":\"Generated Form\",\"properties\":{\"Name\":{\"type\":\"string\",\"title\":\"Name\",\"minLength\":1,\"maxLength\":200},\"Department\":{\"type\":\"string\",\"title\":\"Department\",\"minLength\":1,\"maxLength\":200},\"Satisfaction15\":{\"type\":\"string\",\"title\":\"Satisfaction15\",\"minLength\":1,\"maxLength\":200},\"CommentsAllExceptCommentAreRequired\":{\"type\":\"string\",\"title\":\"Comments All Except Comment Are Required\",\"minLength\":5,\"maxLength\":500,\"format\":\"textarea\"},\"name\":{\"type\":\"string\",\"title\":\"Name\",\"minLength\":1,\"maxLength\":200},\"comments\":{\"type\":\"string\",\"title\":\"Comments\",\"minLength\":5,\"maxLength\":500,\"format\":\"textarea\"}},\"required\":[\"Name\",\"Department\",\"Satisfaction15\",\"CommentsAllExceptCommentAreRequired\",\"name\",\"comments\"],\"additionalProperties\":false}}",
+          "timestamp": "2026-04-18T07:14:09.611Z"
+        }
+      ],
+      "schemas": [
+        {
+          "version": 1,
+          "schema": {
+            "$schema": "http://json-schema.org/draft-07/schema#",
+            "type": "object",
+            "title": "Generated Form",
+            "properties": {
+              "Name": {
+                "type": "string",
+                "title": "Name",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "Department": {
+                "type": "string",
+                "title": "Department",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "Satisfaction15": {
+                "type": "string",
+                "title": "Satisfaction15",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "CommentsAllExceptCommentAreRequired": {
+                "type": "string",
+                "title": "Comments All Except Comment Are Required",
+                "minLength": 5,
+                "maxLength": 500,
+                "format": "textarea"
+              },
+              "name": {
+                "type": "string",
+                "title": "Name",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "comments": {
+                "type": "string",
+                "title": "Comments",
+                "minLength": 5,
+                "maxLength": 500,
+                "format": "textarea"
+              }
+            },
+            "required": [
+              "Name",
+              "Department",
+              "Satisfaction15",
+              "CommentsAllExceptCommentAreRequired",
+              "name",
+              "comments"
+            ],
+            "additionalProperties": false
+          },
+          "timestamp": "2026-04-18T07:14:09.602Z"
+        }
+      ],
+      "version": 1,
+      "createdAt": "2026-04-18T07:13:20.366Z",
+      "updatedAt": "2026-04-18T07:14:09.611Z"
+    }
+  }
+}
