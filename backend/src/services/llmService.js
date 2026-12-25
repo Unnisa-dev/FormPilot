@@ -141,11 +141,13 @@ function extractCommonFields(prompt) {
 }
 
 function extractFieldNames(prompt) {
+  const fieldPrompt = prompt.replace(/\bphone[\s-]+number\b/gi, 'phone');
+
   const deduped = new Set([
-    ...extractQuotedFieldNames(prompt),
-    ...extractWordBeforeField(prompt),
-    ...extractSegmentFields(prompt),
-    ...extractCommonFields(prompt),
+    ...extractQuotedFieldNames(fieldPrompt),
+    ...extractWordBeforeField(fieldPrompt),
+    ...extractSegmentFields(fieldPrompt),
+    ...extractCommonFields(fieldPrompt),
   ]);
 
   return [...deduped].map((name) => sanitizeFieldName(name)).filter(Boolean);
